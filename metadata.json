@@ -1,0 +1,5 @@
+{
+  "name": "LoopTimer",
+  "description": "A recurring loop timer with background support to cycle alerts continuously.",
+  "requestFramePermissions": []
+}
